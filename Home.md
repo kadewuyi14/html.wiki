@@ -7,7 +7,7 @@
 </head>
 <body>
 <h1>Home Page </h1>
-nav { font-weight: bold; font-size: 1.25em; font-color: white;}
+
 
 <div class="nav"><a href = "service.html">SERVICE</a>
 <a href = "index.html">HOME</a>
